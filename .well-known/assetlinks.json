@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "relation": [
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "org.cryptofile.cryptofile",
+      "sha256_cert_fingerprints": [
+        "5E:D8:B2:CE:C8:FE:1D:BF:F4:27:88:4F:38:66:4E:A9:77:A4:65:EF:2E:F1:2C:A1:04:49:FE:73:C7:37:B2:BC"
+      ]
+    }
+  }
+]
